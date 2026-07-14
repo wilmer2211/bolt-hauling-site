@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlRoot">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolt Hauling — Same-Day Junk Removal, Hall County GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --charcoal: #4A2E1E;
+    --amber: #F5A623;
+    --amber-deep: #A85F00;
+    --paper: #FAFAF7;
+    --gray: #6B5847;
+    --line: #E4E2DC;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--paper);
+    color: var(--charcoal);
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.5;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--paper);
+    border-bottom: 2px solid var(--charcoal);
+  }
+  .header-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 0; gap: 12px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand svg { width: 34px; height: 34px; flex-shrink: 0; }
+  .brand-text {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+  }
+  .brand-text .o { color: var(--amber-deep); }
+  .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .lang-toggle {
+    display: flex; border: 2px solid var(--charcoal); border-radius: 3px; overflow: hidden;
+    font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 13px;
+  }
+  .lang-toggle button {
+    background: var(--paper); color: var(--charcoal); border: none; padding: 8px 12px; cursor: pointer;
+  }
+  .lang-toggle button.active { background: var(--charcoal); color: var(--paper); }
+  .lang-toggle button:focus-visible { outline: 2px solid var(--amber); outline-offset: -2px; }
+  .call-btn, .text-btn {
+    display: flex; align-items: center; gap: 8px;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    border-radius: 3px;
+    transition: background 0.15s ease;
+  }
+  .call-btn { background: var(--charcoal); color: var(--paper); }
+  .call-btn:hover { background: var(--amber-deep); }
+  .text-btn { background: transparent; color: var(--charcoal); border: 2px solid var(--charcoal); }
+  .text-btn:hover { background: var(--charcoal); color: var(--paper); }
+  .call-btn:focus-visible, .text-btn:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+  .call-btn svg, .text-btn svg { width: 15px; height: 15px; }
+
+  .hero { padding: 56px 0 40px; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--amber-deep);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: clamp(36px, 5.5vw, 58px);
+    line-height: 1.03;
+    letter-spacing: -0.5px;
+    margin-bottom: 18px;
+  }
+  h1 span { color: var(--amber-deep); }
+  .hero p.sub {
+    font-size: 17px;
+    color: var(--gray);
+    max-width: 46ch;
+    margin-bottom: 28px;
+  }
+  .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--amber);
+    color: var(--charcoal);
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 26px;
+    text-decoration: none;
+    border-radius: 3px;
+    display: inline-flex; align-items: center; gap: 10px;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn-primary:hover { background: #FFB744; transform: translateY(-1px); }
+  .btn-primary:focus-visible { outline: 3px solid var(--charcoal); outline-offset: 2px; }
+  .btn-secondary {
+    border: 2px solid var(--charcoal);
+    color: var(--charcoal);
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 3px;
+  }
+  .btn-secondary:hover { background: var(--charcoal); color: var(--paper); }
+
+  .ticket {
+    background: #FFFFFF;
+    border: 2px solid var(--charcoal);
+    border-radius: 6px;
+    padding: 26px 26px 22px;
+    position: relative;
+    box-shadow: 6px 6px 0 var(--charcoal);
+    transform: rotate(-1.2deg);
+  }
+  .ticket-row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gray);
+    border-bottom: 1px dashed var(--line);
+    padding-bottom: 10px; margin-bottom: 12px;
+  }
+  .ticket-row strong { color: var(--charcoal); font-size: 13px; }
+  .ticket dl { display: grid; grid-template-columns: 1fr auto; row-gap: 9px; font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+  .ticket dt { color: var(--gray); }
+  .ticket dd { font-weight: 700; }
+  .stamp {
+    position: absolute; top: -14px; right: -10px;
+    background: var(--amber);
+    color: var(--charcoal);
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    padding: 8px 14px;
+    border: 2px solid var(--charcoal);
+    border-radius: 4px;
+    transform: rotate(8deg);
+    animation: stamp-in 0.5s cubic-bezier(.2,1.4,.4,1) 0.3s both;
+    white-space: nowrap;
+  }
+  @keyframes stamp-in {
+    0% { opacity: 0; transform: rotate(8deg) scale(1.8); }
+    100% { opacity: 1; transform: rotate(8deg) scale(1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stamp { animation: none; }
+  }
+
+  section { padding: 52px 0; border-top: 1px solid var(--line); }
+  .section-head { margin-bottom: 30px; }
+  .section-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; font-weight: 700; color: var(--amber-deep);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+  }
+  h2 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600; font-size: clamp(24px, 3vw, 32px);
+  }
+
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .why-card {
+    background: #FFFFFF; border: 1px solid var(--line); border-radius: 6px; padding: 22px;
+  }
+  .why-card svg { width: 30px; height: 30px; color: var(--amber-deep); margin-bottom: 12px; }
+  .why-card h3 { font-family: 'Oswald', sans-serif; font-size: 17px; margin-bottom: 6px; }
+  .why-card p { font-size: 13.5px; color: var(--gray); }
+
+  .price-ticket {
+    background: #FFFFFF; border: 2px solid var(--charcoal); border-radius: 6px;
+    overflow: hidden;
+  }
+  .price-ticket table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .price-ticket th {
+    text-align: left; background: var(--charcoal); color: var(--paper);
+    font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 1px;
+    text-transform: uppercase; padding: 10px 18px; font-weight: 600;
+  }
+  .price-ticket td { padding: 12px 18px; border-bottom: 1px dashed var(--line); }
+  .price-ticket tr:last-child td { border-bottom: none; }
+  .price-ticket td.amt { text-align: right; font-family: 'JetBrains Mono', monospace; font-weight: 700; white-space: nowrap; }
+  .price-note { font-size: 13px; color: var(--gray); margin-top: 12px; }
+
+  .haul-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(140px,1fr)); gap: 16px;
+  }
+  .haul-item {
+    background: #FFFFFF; border: 1px solid var(--line); border-radius: 6px;
+    padding: 20px 16px; text-align: center;
+  }
+  .haul-item svg { width: 36px; height: 36px; margin-bottom: 10px; color: var(--amber-deep); }
+  .haul-item span { display: block; font-size: 13px; font-weight: 600; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .step { position: relative; padding-left: 4px; }
+  .step-num {
+    font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 40px;
+    color: var(--line); line-height: 1; margin-bottom: 8px;
+  }
+  .step h3 { font-family: 'Oswald', sans-serif; font-size: 18px; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: var(--gray); }
+
+  .faq-list { border-top: 1px solid var(--line); }
+  .faq-item { border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .faq-item h3 { font-family: 'Oswald', sans-serif; font-size: 16px; margin-bottom: 6px; }
+  .faq-item p { font-size: 14px; color: var(--gray); max-width: 62ch; }
+
+  .area-box {
+    background: var(--charcoal); color: var(--paper);
+    border-radius: 8px; padding: 32px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap;
+  }
+  .area-box h2 { color: var(--paper); }
+  .area-box p { color: #C9C8C2; font-size: 14px; margin-top: 6px; max-width: 42ch; }
+  .area-box .hero-ctas { display:flex; gap:12px; flex-wrap:wrap; }
+
+  footer { padding: 40px 0 50px; text-align: center; }
+  footer .brand-text { justify-content: center; display: flex; }
+  footer .foot-phone {
+    font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 22px;
+    margin: 14px 0 6px; text-decoration: none; display: inline-block;
+  }
+  footer .foot-tag { font-size: 12px; color: var(--gray); letter-spacing: 1.5px; text-transform: uppercase; }
+  footer .foot-ctas { display: flex; justify-content: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .ticket { transform: none; margin-top: 12px; }
+    .steps { grid-template-columns: 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .header-inner { flex-wrap: wrap; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="150" cy="150" r="130" fill="#F5A623"/>
+        <path d="M 178 55 L 100 155 L 140 155 L 118 245 L 205 130 L 160 130 Z" fill="#4A2E1E"/>
+      </svg>
+      <span class="brand-text">B<span class="o">O</span>LT HAULING</span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+      </div>
+      <a class="text-btn" href="sms:6789361301">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span id="hdr-text-label">Text here</span>
+      </a>
+      <a class="call-btn" href="tel:6789361301">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        678-936-1301
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="border-top:none;">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow" id="eyebrow">Hall County, GA</div>
+        <h1 id="hero-h1">Got junk?<br>We're <span>on it</span> today.</h1>
+        <p class="sub" id="hero-sub">One call clears it. Furniture, appliances, garage cleanouts, yard debris — loaded, hauled, and gone, usually same day.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="tel:6789361301">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span id="hero-call-label">Call 678-936-1301</span>
+          </a>
+          <a class="btn-secondary" href="sms:6789361301" id="hero-text-btn">Text here</a>
+        </div>
+      </div>
+
+      <div class="ticket">
+        <div class="stamp" id="stamp-label">SAME DAY</div>
+        <div class="ticket-row">
+          <span id="wo-label">WORK ORDER</span>
+          <strong>BOLT-001</strong>
+        </div>
+        <dl>
+          <dt id="dt1">Single item</dt><dd>$40–75</dd>
+          <dt id="dt2">1/2 truck bed</dt><dd>$100–125</dd>
+          <dt id="dt3">Full truck bed</dt><dd>$125–150</dd>
+          <dt id="dt4">Status</dt><dd style="color:#0F7A4C;" id="dd4">DISPATCHED</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag" id="why-tag">Why Bolt</div>
+        <h2 id="why-h2">Run local, priced fair, shows up fast</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <h3 id="why1-h">Same-day response</h3>
+          <p id="why1-p">Call or text before noon and we'll usually have it gone the same day. No week-long booking queue.</p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v16"/></svg>
+          <h3 id="why2-h">Flat pricing, no hourly clock</h3>
+          <p id="why2-p">You get a price before we load anything. What we quote is what you pay — no surprise fees added on-site.</p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h3 id="why3-h">Local, not a call center</h3>
+          <p id="why3-p">You're talking directly to the person doing the job — not a national dispatch line. We're based right here in Hall County.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag" id="pricing-tag">Pricing</div>
+        <h2 id="pricing-h2">No hourly guessing games</h2>
+      </div>
+      <div class="price-ticket">
+        <table>
+          <tr><th id="th-load">Load</th><th style="text-align:right;" id="th-price">Price</th></tr>
+          <tr><td id="row1">Single small item</td><td class="amt">$40 – $50</td></tr>
+          <tr><td id="row2">Single large item (couch, appliance)</td><td class="amt">$50 – $75</td></tr>
+          <tr><td id="row3">1/4 truck bed</td><td class="amt">$75 – $100</td></tr>
+          <tr><td id="row4">1/2 truck bed</td><td class="amt">$100 – $125</td></tr>
+          <tr><td id="row5">Full truck bed</td><td class="amt">$125 – $150</td></tr>
+        </table>
+      </div>
+      <p class="price-note" id="price-note">Stairs, long carries, disassembly, and same-day rush jobs may add a small fee — always confirmed with you before we start.</p>
+    </div>
+  </section>
+
+  <section id="haul">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag" id="haul-tag">What we take</div>
+        <h2 id="haul-h2">If it fits in the truck, it's gone</h2>
+      </div>
+      <div class="haul-grid">
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 13h18M4 13V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4M2 13v4M22 13v4M5 17v2M19 17v2"/></svg>
+          <span id="haul-item-1">Furniture</span>
+        </div>
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="12" x2="15" y2="12"/></svg>
+          <span id="haul-item-2">Appliances</span>
+        </div>
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7l3-4h12l3 4M3 7h18M3 7v13a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V7"/></svg>
+          <span id="haul-item-3">Garage cleanouts</span>
+        </div>
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v6M12 8c-3 0-5 2-5 5s2 5 5 5 5-2 5-5-2-5-5-5zM12 18v4"/></svg>
+          <span id="haul-item-4">Yard debris</span>
+        </div>
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="1"/><path d="M7 8V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg>
+          <span id="haul-item-5">Storage units</span>
+        </div>
+        <div class="haul-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          <span id="haul-item-6">General junk</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag" id="how-tag">How it works</div>
+        <h2 id="how-h2">Three steps, done today</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3 id="step1-h">Call or text</h3>
+          <p id="step1-p">Send a photo or describe what's going. You get a flat price before we show up — no surprises.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3 id="step2-h">We load it</h3>
+          <p id="step2-p">We do the lifting, carrying, and loading. You point, we haul.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3 id="step3-h">It's gone</h3>
+          <p id="step3-p">Hauled and disposed of properly, same day in most cases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag" id="faq-tag">FAQ</div>
+        <h2 id="faq-h2">Good to know before you call</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 id="faq1-q">Do I need to be home?</h3>
+          <p id="faq1-a">No — if the items are accessible (driveway, curb, garage) we can often handle it without you present. Just confirm details by text first.</p>
+        </div>
+        <div class="faq-item">
+          <h3 id="faq2-q">How do I pay?</h3>
+          <p id="faq2-a">Cash, card, or mobile payment (Venmo/Cash App) — whatever's easiest for you, paid once the job's done.</p>
+        </div>
+        <div class="faq-item">
+          <h3 id="faq3-q">What can't you take?</h3>
+          <p id="faq3-a">Hazardous materials (paint, chemicals, propane tanks) and large concrete/construction debris. Not sure about something? Just text a photo and ask.</p>
+        </div>
+        <div class="faq-item">
+          <h3 id="faq4-q">How fast can you come?</h3>
+          <p id="faq4-a">Most requests are handled same-day or next-day, depending on when you reach out. Text or call for the soonest available slot.</p>
+        </div>
+        <div class="faq-item">
+          <h3 id="faq5-q">Do you recycle or donate?</h3>
+          <p id="faq5-a">When possible, usable items are donated and scrap metal is recycled rather than dumped — good for your conscience and often keeps your price lower.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap">
+      <div class="area-box">
+        <div>
+          <div class="section-tag" style="color:#F5A623;" id="area-tag">Service Area</div>
+          <h2 id="area-h2">Gainesville &amp; Hall County, GA</h2>
+          <p id="area-p">Serving the Lake Lanier area and surrounding Hall County. Not sure if you're in range? Just call — we'll tell you straight.</p>
+        </div>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="tel:6789361301"><span id="area-call-label">Call 678-936-1301</span></a>
+          <a class="btn-secondary" style="border-color:#F5A623; color:#F5A623;" href="sms:6789361301" id="area-text-btn">Text here</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand-text">B<span class="o" style="color:#C77C0E;">O</span>LT HAULING</div>
+    <a class="foot-phone" href="tel:6789361301">678-936-1301</a>
+    <div class="foot-tag" id="foot-tag">Fast Junk Removal · Hall County, GA</div>
+    <div class="foot-ctas">
+      <a class="btn-secondary" href="tel:6789361301" id="foot-call-btn">Call</a>
+      <a class="btn-secondary" href="sms:6789361301" id="foot-text-btn">Text here</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const t = {
+  en: {
+    eyebrow: "Hall County, GA",
+    hero_h1: "Got junk?<br>We're <span>on it</span> today.",
+    hero_sub: "One call clears it. Furniture, appliances, garage cleanouts, yard debris — loaded, hauled, and gone, usually same day.",
+    hero_call_label: "Call 678-936-1301",
+    hero_text_btn: "Text here",
+    hdr_text_label: "Text here",
+    stamp_label: "SAME DAY",
+    wo_label: "WORK ORDER",
+    dt1: "Single item", dt2: "1/2 truck bed", dt3: "Full truck bed", dt4: "Status", dd4: "DISPATCHED",
+    why_tag: "Why Bolt", why_h2: "Run local, priced fair, shows up fast",
+    why1_h: "Same-day response", why1_p: "Call or text before noon and we'll usually have it gone the same day. No week-long booking queue.",
+    why2_h: "Flat pricing, no hourly clock", why2_p: "You get a price before we load anything. What we quote is what you pay — no surprise fees added on-site.",
+    why3_h: "Local, not a call center", why3_p: "You're talking directly to the person doing the job — not a national dispatch line. We're based right here in Hall County.",
+    pricing_tag: "Pricing", pricing_h2: "No hourly guessing games",
+    th_load: "Load", th_price: "Price",
+    row1: "Single small item", row2: "Single large item (couch, appliance)",
+    row3: "1/4 truck bed", row4: "1/2 truck bed", row5: "Full truck bed",
+    price_note: "Stairs, long carries, disassembly, and same-day rush jobs may add a small fee — always confirmed with you before we start.",
+    haul_tag: "What we take", haul_h2: "If it fits in the truck, it's gone",
+    haul1: "Furniture", haul2: "Appliances", haul3: "Garage cleanouts",
+    haul4: "Yard debris", haul5: "Storage units", haul6: "General junk",
+    how_tag: "How it works", how_h2: "Three steps, done today",
+    step1_h: "Call or text", step1_p: "Send a photo or describe what's going. You get a flat price before we show up — no surprises.",
+    step2_h: "We load it", step2_p: "We do the lifting, carrying, and loading. You point, we haul.",
+    step3_h: "It's gone", step3_p: "Hauled and disposed of properly, same day in most cases.",
+    faq_tag: "FAQ", faq_h2: "Good to know before you call",
+    faq1_q: "Do I need to be home?", faq1_a: "No — if the items are accessible (driveway, curb, garage) we can often handle it without you present. Just confirm details by text first.",
+    faq2_q: "How do I pay?", faq2_a: "Cash, card, or mobile payment (Venmo/Cash App) — whatever's easiest for you, paid once the job's done.",
+    faq3_q: "What can't you take?", faq3_a: "Hazardous materials (paint, chemicals, propane tanks) and large concrete/construction debris. Not sure about something? Just text a photo and ask.",
+    faq4_q: "How fast can you come?", faq4_a: "Most requests are handled same-day or next-day, depending on when you reach out. Text or call for the soonest available slot.",
+    faq5_q: "Do you recycle or donate?", faq5_a: "When possible, usable items are donated and scrap metal is recycled rather than dumped — good for your conscience and often keeps your price lower.",
+    area_tag: "Service Area", area_h2: "Gainesville &amp; Hall County, GA",
+    area_p: "Serving the Lake Lanier area and surrounding Hall County. Not sure if you're in range? Just call — we'll tell you straight.",
+    area_call_label: "Call 678-936-1301", area_text_btn: "Text here",
+    foot_tag: "Fast Junk Removal · Hall County, GA",
+    foot_call_btn: "Call", foot_text_btn: "Text here"
+  },
+  es: {
+    eyebrow: "Condado de Hall, GA",
+    hero_h1: "¿Tienes chatarra?<br>Nos <span>encargamos</span> hoy mismo.",
+    hero_sub: "Una llamada y listo. Muebles, electrodomésticos, limpieza de garajes, desechos de jardín — cargado, transportado y fuera, normalmente el mismo día.",
+    hero_call_label: "Llama al 678-936-1301",
+    hero_text_btn: "Escríbenos aquí",
+    hdr_text_label: "Escríbenos aquí",
+    stamp_label: "MISMO DÍA",
+    wo_label: "ORDEN DE TRABAJO",
+    dt1: "Artículo individual", dt2: "Media carga", dt3: "Carga completa", dt4: "Estado", dd4: "EN CAMINO",
+    why_tag: "Por qué Bolt", why_h2: "Negocio local, precios justos, respuesta rápida",
+    why1_h: "Respuesta el mismo día", why1_p: "Llama o escribe antes del mediodía y normalmente lo tendremos listo ese mismo día. Sin listas de espera de una semana.",
+    why2_h: "Precio fijo, sin cobro por hora", why2_p: "Te damos un precio antes de cargar nada. Lo que cotizamos es lo que pagas — sin cargos sorpresa en el lugar.",
+    why3_h: "Local, no un centro de llamadas", why3_p: "Hablas directamente con la persona que hace el trabajo — no con una línea nacional. Estamos aquí mismo, en el Condado de Hall.",
+    pricing_tag: "Precios", pricing_h2: "Sin adivinar tarifas por hora",
+    th_load: "Carga", th_price: "Precio",
+    row1: "Un artículo pequeño", row2: "Un artículo grande (sofá, electrodoméstico)",
+    row3: "1/4 de carga", row4: "Media carga", row5: "Carga completa",
+    price_note: "Escaleras, distancias largas, desarmar muebles y trabajos urgentes el mismo día pueden tener un cargo adicional — siempre confirmado contigo antes de empezar.",
+    haul_tag: "Qué recogemos", haul_h2: "Si cabe en el camión, desaparece",
+    haul1: "Muebles", haul2: "Electrodomésticos", haul3: "Limpieza de garajes",
+    haul4: "Desechos de jardín", haul5: "Unidades de almacenamiento", haul6: "Chatarra en general",
+    how_tag: "Cómo funciona", how_h2: "Tres pasos, listo hoy",
+    step1_h: "Llama o envía mensaje", step1_p: "Envía una foto o describe qué se va. Te damos un precio fijo antes de llegar — sin sorpresas.",
+    step2_h: "Lo cargamos", step2_p: "Nosotros levantamos, cargamos y transportamos. Tú señalas, nosotros trabajamos.",
+    step3_h: "Listo, se fue", step3_p: "Transportado y desechado correctamente, normalmente el mismo día.",
+    faq_tag: "Preguntas frecuentes", faq_h2: "Bueno saberlo antes de llamar",
+    faq1_q: "¿Necesito estar en casa?", faq1_a: "No — si los artículos son accesibles (entrada, acera, garaje) muchas veces podemos hacerlo sin que estés presente. Solo confirma los detalles por mensaje primero.",
+    faq2_q: "¿Cómo pago?", faq2_a: "Efectivo, tarjeta o pago móvil (Venmo/Cash App) — lo que te sea más fácil, se paga al terminar el trabajo.",
+    faq3_q: "¿Qué no aceptan?", faq3_a: "Materiales peligrosos (pintura, químicos, tanques de propano) y escombros grandes de concreto o construcción. ¿No estás seguro? Envía una foto y pregunta.",
+    faq4_q: "¿Qué tan rápido pueden venir?", faq4_a: "La mayoría de las solicitudes se atienden el mismo día o al siguiente, según cuándo nos contactes. Llama o escribe para el horario más pronto disponible.",
+    faq5_q: "¿Reciclan o donan?", faq5_a: "Cuando es posible, los artículos utilizables se donan y el metal se recicla en vez de tirarse — bueno para tu conciencia y a veces reduce tu precio.",
+    area_tag: "Área de servicio", area_h2: "Gainesville y el Condado de Hall, GA",
+    area_p: "Servimos el área de Lake Lanier y el Condado de Hall. ¿No sabes si estás en la zona? Solo llama y te lo decimos claro.",
+    area_call_label: "Llama al 678-936-1301", area_text_btn: "Escríbenos aquí",
+    foot_tag: "Recolección Rápida de Chatarra · Condado de Hall, GA",
+    foot_call_btn: "Llamar", foot_text_btn: "Escríbenos aquí"
+  }
+};
+
+function setLang(lang) {
+  const d = t[lang];
+  document.getElementById('htmlRoot').lang = lang;
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+  document.getElementById('eyebrow').textContent = d.eyebrow;
+  document.getElementById('hero-h1').innerHTML = d.hero_h1;
+  document.getElementById('hero-sub').textContent = d.hero_sub;
+  document.getElementById('hero-call-label').textContent = d.hero_call_label;
+  document.getElementById('hero-text-btn').textContent = d.hero_text_btn;
+  document.getElementById('hdr-text-label').textContent = d.hdr_text_label;
+  document.getElementById('stamp-label').textContent = d.stamp_label;
+  document.getElementById('wo-label').textContent = d.wo_label;
+  document.getElementById('dt1').textContent = d.dt1;
+  document.getElementById('dt2').textContent = d.dt2;
+  document.getElementById('dt3').textContent = d.dt3;
+  document.getElementById('dt4').textContent = d.dt4;
+  document.getElementById('dd4').textContent = d.dd4;
+  document.getElementById('why-tag').textContent = d.why_tag;
+  document.getElementById('why-h2').textContent = d.why_h2;
+  document.getElementById('why1-h').textContent = d.why1_h;
+  document.getElementById('why1-p').textContent = d.why1_p;
+  document.getElementById('why2-h').textContent = d.why2_h;
+  document.getElementById('why2-p').textContent = d.why2_p;
+  document.getElementById('why3-h').textContent = d.why3_h;
+  document.getElementById('why3-p').textContent = d.why3_p;
+  document.getElementById('pricing-tag').textContent = d.pricing_tag;
+  document.getElementById('pricing-h2').textContent = d.pricing_h2;
+  document.getElementById('th-load').textContent = d.th_load;
+  document.getElementById('th-price').textContent = d.th_price;
+  document.getElementById('row1').textContent = d.row1;
+  document.getElementById('row2').textContent = d.row2;
+  document.getElementById('row3').textContent = d.row3;
+  document.getElementById('row4').textContent = d.row4;
+  document.getElementById('row5').textContent = d.row5;
+  document.getElementById('price-note').textContent = d.price_note;
+  document.getElementById('haul-tag').textContent = d.haul_tag;
+  document.getElementById('haul-h2').textContent = d.haul_h2;
+  document.getElementById('haul-item-1').textContent = d.haul1;
+  document.getElementById('haul-item-2').textContent = d.haul2;
+  document.getElementById('haul-item-3').textContent = d.haul3;
+  document.getElementById('haul-item-4').textContent = d.haul4;
+  document.getElementById('haul-item-5').textContent = d.haul5;
+  document.getElementById('haul-item-6').textContent = d.haul6;
+  document.getElementById('how-tag').textContent = d.how_tag;
+  document.getElementById('how-h2').textContent = d.how_h2;
+  document.getElementById('step1-h').textContent = d.step1_h;
+  document.getElementById('step1-p').textContent = d.step1_p;
+  document.getElementById('step2-h').textContent = d.step2_h;
+  document.getElementById('step2-p').textContent = d.step2_p;
+  document.getElementById('step3-h').textContent = d.step3_h;
+  document.getElementById('step3-p').textContent = d.step3_p;
+  document.getElementById('faq-tag').textContent = d.faq_tag;
+  document.getElementById('faq-h2').textContent = d.faq_h2;
+  document.getElementById('faq1-q').textContent = d.faq1_q;
+  document.getElementById('faq1-a').textContent = d.faq1_a;
+  document.getElementById('faq2-q').textContent = d.faq2_q;
+  document.getElementById('faq2-a').textContent = d.faq2_a;
+  document.getElementById('faq3-q').textContent = d.faq3_q;
+  document.getElementById('faq3-a').textContent = d.faq3_a;
+  document.getElementById('faq4-q').textContent = d.faq4_q;
+  document.getElementById('faq4-a').textContent = d.faq4_a;
+  document.getElementById('faq5-q').textContent = d.faq5_q;
+  document.getElementById('faq5-a').textContent = d.faq5_a;
+  document.getElementById('area-tag').textContent = d.area_tag;
+  document.getElementById('area-h2').innerHTML = d.area_h2;
+  document.getElementById('area-p').textContent = d.area_p;
+  document.getElementById('area-call-label').textContent = d.area_call_label;
+  document.getElementById('area-text-btn').textContent = d.area_text_btn;
+  document.getElementById('foot-tag').textContent = d.foot_tag;
+  document.getElementById('foot-call-btn').textContent = d.foot_call_btn;
+  document.getElementById('foot-text-btn').textContent = d.foot_text_btn;
+}
+
+(function initLang(){
+  const browserLang = (navigator.language || '').toLowerCase();
+  setLang(browserLang.startsWith('es') ? 'es' : 'en');
+})();
+</script>
+
+</body>
+</html>
